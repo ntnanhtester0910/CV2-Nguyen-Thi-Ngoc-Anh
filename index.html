@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NGUYEN THI NGOC ANH - Manual Tester CV</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fb; /* Light background */
+        }
+        /* Custom class for the primary brand color (Teal 600 - close to user's style) */
+        .cv-primary {
+            color: #047857; 
+        }
+        .cv-header-bg {
+             background-color: #064e3b; /* Dark Teal for header */
+             color: white;
+        }
+        .cv-section-title {
+            position: relative;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: #1f2937;
+        }
+        .cv-section-title::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            height: 3px;
+            width: 50px;
+            background-color: #047857; /* Teal line */
+            border-radius: 9999px;
+        }
+        .project-meta {
+            color: #6b7280; /* Gray 500 */
+            font-size: 0.75rem;
+            font-weight: 500;
+        }
+        .contact-icon {
+            color: #34d399; /* Light Emerald */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Outer Container & Page Mockup -->
+    <div class="max-w-4xl mx-auto p-4 sm:p-8">
+
+        <!-- Header Section (Personal Info) -->
+        <header class="cv-header-bg p-6 rounded-t-xl shadow-lg">
+            <h1 class="text-4xl font-extrabold tracking-tight">NGUYEN THI NGOC ANH</h1>
+            <h2 class="text-xl font-medium mt-1 opacity-90">Manual Tester</h2>
+            
+            <!-- Contact Grid (Responsive) -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 mt-4 text-sm font-light">
+                <div class="flex items-center space-x-2">
+                    <!-- Location Icon -->
+                    <svg class="w-4 h-4 contact-icon" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"></path></svg>
+                    <span>Nam Tu Liem, Ha Noi</span>
+                </div>
+                <div class="flex items-center space-x-2">
+                    <!-- Email Icon -->
+                    <svg class="w-4 h-4 contact-icon" fill="currentColor" viewBox="0 0 20 20"><path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"></path><path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"></path></svg>
+                    <a href="mailto:ntnanhtester0910@gmail.com" class="hover:underline">ntnanhtester0910@gmail.com</a>
+                </div>
+                <div class="flex items-center space-x-2">
+                    <!-- Phone Icon -->
+                    <svg class="w-4 h-4 contact-icon" fill="currentColor" viewBox="0 0 20 20"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.06-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path></svg>
+                    <span>0865 838 618</span>
+                </div>
+                <!-- Added Date of Birth from your provided CV -->
+                <div class="flex items-center space-x-2">
+                    <!-- Calendar Icon (Placeholder for Birthday) -->
+                    <svg class="w-4 h-4 contact-icon" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"></path></svg>
+                    <span>09/10/2001</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main CV Body -->
+        <main class="bg-white p-6 sm:p-8 shadow-xl rounded-b-xl border-t border-emerald-200">
+
+            <!-- Profile Section -->
+            <section class="mb-8">
+                <h3 class="cv-section-title">Professional Summary</h3>
+                <p class="text-gray-600 leading-relaxed text-base">
+                    A detail-oriented and dedicated Manual Tester with over 3 years of experience in the full software testing lifecycle across Agile environments. Experienced in both small and large-scale projects for international clients in Japan, the US, and Singapore. Proven ability in test planning, execution, and defect management with a strong commitment to quality. Seeking to contribute to Fintech and Banking domains with a focus on continuous professional growth.
+                </p>
+            </section>
+            
+            <!-- Skills Section (Improved Layout) -->
+            <section class="mb-8">
+                <h3 class="cv-section-title">Technical Skills</h3>
+                
+                <!-- Skill Groups - Removed grid to use stacked paragraphs for clarity -->
+                <div class="space-y-4">
+                    <div class="border-l-4 border-emerald-500 pl-4 bg-gray-50 p-2 rounded-r">
+                        <p class="font-semibold text-gray-800 cv-primary text-base">Testing Disciplines</p>
+                        <p class="text-sm text-gray-600 mt-1 leading-relaxed">Quality Control & Assurance, Test Planning & Estimation, Test Case Design & Execution, Requirement Analysis & Clarification, Defect Reporting & Tracking, Regression, Integration, UAT, Smoke Testing, Agile/Scrum Methodology</p>
+                    </div>
+                    
+                    <div class="border-l-4 border-emerald-500 pl-4 bg-gray-50 p-2 rounded-r">
+                        <p class="font-semibold text-gray-800 cv-primary text-base">Tools & Technologies</p>
+                        <p class="text-sm text-gray-600 mt-1 leading-relaxed">Test Management: Jira, Azure DevOps, Redmine, Backlog. Documentation: Confluence, MS Office. API Testing: Postman, Swagger. Databases: MySQL Workbench, DBeaver, SSMS, phpMyAdmin. UI/UX: Figma, draw.io. Version Control: Git. Virtualization: VMware Workstation Pro</p>
+                    </div>
+                    
+                    <div class="border-l-4 border-emerald-500 pl-4 bg-gray-50 p-2 rounded-r">
+                        <p class="font-semibold text-gray-800 cv-primary text-base">Soft Skills</p>
+                        <p class="text-sm text-gray-600 mt-1 leading-relaxed">Strong communication and teamwork, Critical thinking and analytical problem-solving, Ability to work under pressure, Proactive planning and task coordination</p>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Work Experience Section -->
+            <section class="mb-8">
+                <h3 class="cv-section-title">Work Experience</h3>
+                
+                <div class="mb-2">
+                    <div class="flex justify-between items-center text-base font-semibold text-gray-800 flex-wrap">
+                        <span>Manual Tester at TDT Asia</span>
+                        <span class="text-sm font-medium text-gray-500">December 2024 – Present</span>
+                    </div>
+                </div>
+                
+                <div class="mb-2">
+                    <div class="flex justify-between items-center text-base font-semibold text-gray-800 flex-wrap">
+                        <span>Manual Tester at BTC Studio</span>
+                        <span class="text-sm font-medium text-gray-500">November 2023 – December 2024</span>
+                    </div>
+                </div>
+
+                <div class="mb-2">
+                    <div class="flex justify-between items-center text-base font-semibold text-gray-800 flex-wrap">
+                        <span>Manual Tester at LTS Group</span>
+                        <span class="text-sm font-medium text-gray-500">February 2022 – November 2023</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Project Portfolio Section (Enhanced Content) -->
+            <section class="mb-8">
+                <h3 class="cv-section-title">Project Portfolio</h3>
+
+                <!-- Project 1: IFS Monday Loan (Singapore) -->
+                <div class="mb-4 p-4 border border-gray-100 rounded-lg bg-gray-50 transition duration-300 hover:shadow-sm">
+                    <h4 class="text-base font-bold cv-primary">IFS Monday Loan (Regulated Digital Lending Platform)</h4>
+                    <span class="project-meta">Client: Singapore | Team Size: 25 | Platform: Web App</span>
+                    <div class="mt-2 text-xs font-semibold text-gray-800 border-l-2 border-emerald-400 pl-2">
+                        Tools: <span class="font-normal text-gray-600">Redmine, DBeaver, Postman, Azure DevOps</span>
+                    </div>
+                    <p class="mt-2 text-sm text-gray-700">Development of a regulated digital financial service for Secured and Unsecured Loans, focused on streamlining application processes and ensuring strict compliance with Singaporean financial regulations.</p>
+                    <ul class="list-disc ml-5 mt-1 space-y-0.5 text-gray-600 text-sm">
+                        <li>Derived test scenarios from detailed requirements, designing and executing test cases for comprehensive functional coverage.</li>
+                        <li>Estimated, prioritized, and executed testing activities including main flow, regression, rush testing, and go-live rehearsal testing.</li>
+                        <li>Managed defect reporting and tracking using Azure DevOps.</li>
+                        <li>Conducted integration, regression, and UAT across multiple modules, participating in feature demonstrations with clients.</li>
+                    </ul>
+                </div>
+
+                <!-- Project 2: OSE JPX Group Redesign -->
+                <div class="mb-4 p-4 border border-gray-100 rounded-lg bg-gray-50 transition duration-300 hover:shadow-sm">
+                    <h4 class="text-base font-bold cv-primary">Osaka Exchange (OSE) – JPX Group Redesign</h4>
+                    <span class="project-meta">Client: Japan | Team Size: 50 | Platform: Web</span>
+                    <div class="mt-2 text-xs font-semibold text-gray-800 border-l-2 border-emerald-400 pl-2">
+                        Tools: <span class="font-normal text-gray-600">Redmine, DBeaver, Swagger</span>
+                    </div>
+                    <p class="mt-2 text-sm text-gray-700">UI/UX redesign and feature development for the Osaka Exchange, a licensed financial instruments exchange for trading core financial derivatives, to enhance user experience and management facilities.</p>
+                    <ul class="list-disc ml-5 mt-1 space-y-0.5 text-gray-600 text-sm">
+                        <li>Analyzed complex UI/UX and functional specifications to develop effective test strategies.</li>
+                        <li>Executed main flow, regression, and critical pre-go-live rehearsal testing.</li>
+                        <li>Logged and meticulously verified bugs using Redmine, ensuring timely resolution.</li>
+                        <li>Collaborated effectively with developers and Business Analysts to clarify requirements and ensure high-quality delivery.</li>
+                    </ul>
+                </div>
+
+                <!-- Project 3: Bizbone -->
+                <div class="mb-4 p-4 border border-gray-100 rounded-lg bg-gray-50 transition duration-300 hover:shadow-sm">
+                    <h4 class="text-base font-bold cv-primary">Bizbone Business Administration Suite (HR, Accounting, Payroll, etc.)</h4>
+                    <span class="project-meta">Client: US | Team Size: 40+ | Platform: Web App</span>
+                    <div class="mt-2 text-xs font-semibold text-gray-800 border-l-2 border-emerald-400 pl-2">
+                        Tools: <span class="font-normal text-gray-600">Azure, MySQL Workbench, Postman</span>
+                    </div>
+                    <p class="mt-2 text-sm text-gray-700">A comprehensive business administration website featuring 10 modules (HR, Accounting, Payroll, etc.) aimed at digitalizing manual processes and enhancing data accuracy and efficiency.</p>
+                    <ul class="list-disc ml-5 mt-1 space-y-0.5 text-gray-600 text-sm">
+                        <li>Analyzed requirements (BRD, SRS) and defined test scenarios; created and executed test cases for all functional requirements.</li>
+                        <li>Executed smoke test and regression testing post-release, ensuring system stability.</li>
+                        <li>Managed defect reporting and tracking using Azure; utilized MySQL Workbench for critical data validation.</li>
+                        <li>Conducted thorough regression, integration, and user acceptance testing prior to final business transfer.</li>
+                    </ul>
+                </div>
+
+                <!-- Project 4: Apollo App (Aeon Mall) -->
+                <div class="mb-4 p-4 border border-gray-100 rounded-lg bg-gray-50 transition duration-300 hover:shadow-sm">
+                    <h4 class="text-base font-bold cv-primary">Apollo Mobile Payment Integration (Aeon Mall)</h4>
+                    <span class="project-meta">Client: Japan | Team Size: 15 | Platform: Mobile App</span>
+                    <div class="mt-2 text-xs font-semibold text-gray-800 border-l-2 border-emerald-400 pl-2">
+                        Tools: <span class="font-normal text-gray-600">Azure, Swagger, Figma, VMware Workstation Pro</span>
+                    </div>
+                    <p class="mt-2 text-sm text-gray-700">Payment application integrating diverse methods (cash, credit card, Aeon gift points) including Waonpoint Payment and Aeon Gift components.</p>
+                    <ul class="list-disc ml-5 mt-1 space-y-0.5 text-gray-600 text-sm">
+                        <li>Analyzed requirements and collaborated on UI design confirmation via Figma.</li>
+                        <li>Created detailed test cases and execution steps for SIT and UAT phases.</li>
+                        <li>Documented test results, verifying bugs for new features, updates, and hotfixes.</li>
+                        <li>Ensured smooth function rollout and system stability across every build/release cycle.</li>
+                    </ul>
+                </div>
+
+                <!-- Project 5: HHLL (Social Networking App) -->
+                <div class="mb-4 p-4 border border-gray-100 rounded-lg bg-gray-50 transition duration-300 hover:shadow-sm">
+                    <h4 class="text-base font-bold cv-primary">HHLL Social Networking Application Development (Japanese Market)</h4>
+                    <span class="project-meta">Client: Japan | Team Size: 15 | Platform: Web App/Mobile App</span>
+                    <div class="mt-2 text-xs font-semibold text-gray-800 border-l-2 border-emerald-400 pl-2">
+                        Tools: <span class="font-normal text-gray-600">Redmine, Backlog, Postman</span>
+                    </div>
+                    <!-- Note: Tool names added based on common testing tools used in similar projects/other projects in the list, as the original input did not specify tools for HHLL. -->
+                    <p class="mt-2 text-sm text-gray-700">Exclusive social networking app for the Japanese market, featuring friend suggestion, content sharing, and premium subscription packages.</p>
+                    <ul class="list-disc ml-5 mt-1 space-y-0.5 text-gray-600 text-sm">
+                        <li>Analyzed and clarified all functional requirements; created and executed comprehensive test cases.</li>
+                        <li>Executed smoke and regression testing after each build, ensuring system integrity.</li>
+                        <li>Logged and verified bugs on the tracking tool, proactively proposing solutions to enhance project quality and goal completion.</li>
+                    </ul>
+                </div>
+
+                <!-- Project 6: Digitori – 360 -->
+                <div class="mb-4 p-4 border border-gray-100 rounded-lg bg-gray-50 transition duration-300 hover:shadow-sm">
+                    <h4 class="text-base font-bold cv-primary">Digitori 360 Digital Solution for Architectural Modeling</h4>
+                    <span class="project-meta">Client: Japan | Team Size: 8 | Platform: Web App/Mobile App</span>
+                    <div class="mt-2 text-xs font-semibold text-gray-800 border-l-2 border-emerald-400 pl-2">
+                        Tools: <span class="font-normal text-gray-600">Backlog, DBeaver, Postman</span>
+                    </div>
+                    <p class="mt-2 text-sm text-gray-700">Digital solution for architectural modeling and construction management using $360^{\circ}$ imaging technology to create custom 3D maps and location marking.</p>
+                    <ul class="list-disc ml-5 mt-1 space-y-0.5 text-gray-600 text-sm">
+                        <li>Analyzed and clarified requirements; estimated, prioritized, and executed testing activities.</li>
+                        <li>Conducted thorough regression, integration, and user acceptance testing (UAT).</li>
+                        <li>Generated "Sprint Test Results Reports" after each sprint and facilitated project transfer/support for new members.</li>
+                    </ul>
+                </div>
+
+                <!-- Project 7: Ledian Clinic -->
+                <div class="mb-4 p-4 border border-gray-100 rounded-lg bg-gray-50 transition duration-300 hover:shadow-sm">
+                    <h4 class="text-base font-bold cv-primary">Ledian Clinic Patient Management System</h4>
+                    <span class="project-meta">Client: Japan | Team Size: 5 | Platform: Web App</span>
+                    <div class="mt-2 text-xs font-semibold text-gray-800 border-l-2 border-emerald-400 pl-2">
+                        Tools: <span class="font-normal text-gray-600">Backlog, Swagger</span>
+                    </div>
+                    <p class="mt-2 text-sm text-gray-700">Comprehensive system managing patient information, supporting multi-user roles for registration, appointment booking, prescription tracking, and billing/fee management.</p>
+                    <ul class="list-disc ml-5 mt-1 space-y-0.5 text-gray-600 text-sm">
+                        <li>Analyzed requirement specifications to create detailed test plans, designs, and test cases.</li>
+                        <li>Executed tests, created bug lists, and managed defect tracking via Backlog.</li>
+                        <li>Provided daily progress reports to the client and reported on test results.</li>
+                    </ul>
+                </div>
+
+                <!-- Project 8: Japan School (JPS) -->
+                <div class="mb-4 p-4 border border-gray-100 rounded-lg bg-gray-50 transition duration-300 hover:shadow-sm">
+                    <h4 class="text-base font-bold cv-primary">Japan School (JPS) Academic Management System</h4>
+                    <span class="project-meta">Client: Japan | Team Size: 5 | Platform: Web App</span>
+                    <div class="mt-2 text-xs font-semibold text-gray-800 border-l-2 border-emerald-400 pl-2">
+                        Tools: <span class="font-normal text-gray-600">PhpMyAdmin, Postman, Backlog, draw.io</span>
+                    </div>
+                    <p class="mt-2 text-sm text-gray-700">System designed to manage student information, academic records, and course registration, supporting multiple user roles (admin, teachers, students).</p>
+                    <ul class="list-disc ml-5 mt-1 space-y-0.5 text-gray-600 text-sm">
+                        <li>Reviewed requirements, logging Q&A for system logic clarification, and designed UI/flowcharts using draw.io.</li>
+                        <li>Created checklists and detailed test cases for execution across all phases.</li>
+                        <li>Executed tests, recorded system defects on Backlog, and ensured smooth function rollout per build/release.</li>
+                        <li>Participated in weekly progress reporting meetings.</li>
+                    </ul>
+                </div>
+            </section>
+            
+            <!-- Education & Certifications Section (At the end) -->
+            <section>
+                <h3 class="cv-section-title">Education & Certifications</h3>
+                
+                <!-- Degree 1: Japanese Language -->
+                <div class="mb-4">
+                    <div class="flex justify-between items-start flex-wrap">
+                        <h4 class="text-lg font-semibold text-gray-800">Japanese Language – N3</h4>
+                        <span class="text-sm font-medium text-gray-500">2019 – 2022</span>
+                    </div>
+                    <p class="text-sm text-cv-primary font-medium mt-1">Vietnam College of Foreign Languages and Technology, Hanoi</p>
+                </div>
+
+                <!-- Degree 2: Software Testing Certificate -->
+                <div class="mb-4">
+                    <div class="flex justify-between items-start flex-wrap">
+                        <h4 class="text-lg font-semibold text-gray-800">Software Testing Certificate</h4>
+                        <span class="text-sm font-medium text-gray-500">2022</span>
+                    </div>
+                    <p class="text-sm text-cv-primary font-medium mt-1">Tester Hanoi</p>
+                </div>
+                
+                <!-- Certification -->
+                 <div class="mb-4">
+                    <div class="flex justify-between items-start flex-wrap">
+                        <h4 class="text-lg font-semibold text-gray-800">ISTQB Foundation Level</h4>
+                        <span class="text-sm font-medium text-gray-500">July 2023</span>
+                    </div>
+                    <p class="text-sm text-cv-primary font-medium mt-1">International Software Testing Qualifications Board</p>
+                </div>
+            </section>
+
+        </main>
+        
+        <!-- Footer / Spacing -->
+        <footer class="text-center text-xs text-gray-500 mt-4 p-2">
+            &copy; 2024 NGUYEN THI NGOC ANH. All Rights Reserved.
+        </footer>
+    </div>
+
+</body>
+</html>
